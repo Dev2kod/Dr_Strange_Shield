@@ -1,4 +1,4 @@
-# Dr. Strange AI Webcam
+# Dr. Strange Shield AI Webcam
 
 Overlays spinning mystic shields on your hands in real time using OpenCV +
 MediaPipe hand tracking. The shield graphic is generated procedurally — no
